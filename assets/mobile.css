@@ -1,0 +1,124 @@
+/* ===== Mobile-specific CSS ===== */
+/* Loaded conditionally for small screens */
+
+@media (max-width: 900px) {
+  /* Override Streamlit's default padding */
+  .stApp .block-container {
+    padding: 0.6rem 0.6rem 5.5rem !important;
+  }
+
+  /* Full-width cards */
+  .metric-card {
+    min-height: 100px;
+    padding: 12px 14px;
+  }
+
+  /* Single column for all multi-column layouts */
+  .stApp [data-testid="column"] {
+    flex: 1 1 100% !important;
+    min-width: 100% !important;
+  }
+
+  .row-widget.stHorizontalBlock {
+    flex-wrap: wrap !important;
+  }
+
+  /* Map height adjustment */
+  #shell {
+    height: 380px !important;
+  }
+
+  /* Adjust gauge charts */
+  .js-plotly-plot {
+    max-height: 250px;
+  }
+
+  /* Form full-width */
+  [data-testid="stForm"] {
+    padding: 12px !important;
+  }
+
+  /* Text size readability */
+  .glass-panel {
+    font-size: 0.85rem;
+    padding: 14px;
+  }
+
+  .advice {
+    font-size: 0.85rem;
+    padding: 14px;
+  }
+
+  /* Tables scrollable */
+  [data-testid="stTable"] {
+    overflow-x: auto;
+    display: block;
+  }
+
+  /* AI output panel */
+  .ai-panel {
+    font-size: 0.82rem;
+    padding: 14px;
+  }
+
+  /* Parking cards */
+  .parking-card {
+    padding: 10px 12px;
+  }
+
+  /* Expander */
+  [data-testid="stExpander"] {
+    font-size: 0.85rem;
+  }
+
+  /* Select dropdowns full width */
+  [data-testid="stSelectbox"] {
+    width: 100% !important;
+  }
+
+  /* Radio buttons full width */
+  [data-testid="stRadio"] > div {
+    flex-direction: column !important;
+  }
+
+  [data-testid="stRadio"] label {
+    width: 100%;
+  }
+
+  /* Checkbox full width */
+  [data-testid="stCheckbox"] label {
+    width: 100%;
+  }
+
+  /* Top nav compact */
+  .top-nav {
+    height: 44px;
+    padding: 0 10px;
+  }
+
+  .top-nav-logo {
+    font-size: 0.9rem;
+  }
+
+  .top-nav-status {
+    font-size: 0.68rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .block-container {
+    padding: 0.4rem 0.4rem 5rem !important;
+  }
+
+  .metric-value {
+    font-size: 1.2rem;
+  }
+
+  .page-hero h1 {
+    font-size: 1.1rem;
+  }
+
+  #shell {
+    height: 300px !important;
+  }
+}
